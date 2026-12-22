@@ -1,0 +1,19 @@
+{
+  "title": "Pure Lean 4 Formal Resolution of HLTH-20250: Hepatitis C Management, Micro-Elimination, and Underserved Unique Populations",
+  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20250: Management and Treatment of Hepatitis C in Unique Populations (Solitano et al., Viruses 2021)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "sntntHb"
+    }
+  ],
+  "keywords": [
+    "lean4",
+    "formal-verification",
+    "hepatitis-c",
+    "micro-elimination",
+    "health-equity",
+    "hlth-20250"
+  ]
+}
