@@ -1,11 +1,11 @@
 {
-  "title": "Pure Lean 4 Formal Resolution of HLTH-20250: Hepatitis C Management, Micro-Elimination, and Underserved Unique Populations",
-  "description": "Pure Lean 4.36.0 (zero-import) formal resolution of HLTH-20250: Management and Treatment of Hepatitis C in Unique Populations (Solitano et al., Viruses 2021)",
+  "title": "Lean 4 Elementary Ordered-Field Quantitative Model Inspired by HLTH-20250: Hepatitis C Management, Micro-Elimination, and Underserved Unique Populations",
+  "description": "<p>This repository provides an elementary Lean 4 ordered-field quantitative accounting template inspired by <strong>HLTH-20250</strong> (Virginia Solitano, Maria Corina Plaz Torres, Nicola Pugliese, and Alessio Aghemo, <em>Management and Treatment of Hepatitis C: Are There Still Unsolved Problems and Unique Populations?</em>, <em>Viruses</em>, 2021, DOI: 10.3390/v13061048), illustrating basic algebraic and monotonicity relationships applied to terminology from <strong>Hepatitis C Management, Micro-Elimination, and Underserved Unique Populations</strong>. Scope note: these theorems are elementary algebraic identities and monotonicity properties over an arbitrary ordered field and do not resolve the underlying clinical, empirical, or public-health open questions discussed in the cited paper.</p><p>Over an arbitrary ordered field <code>K</code>, 4 main theorems are proved: (1) <code>test_and_treat_cascade_cure_gain</code> shows that for cohort scale <code>P &gt; 0</code>, raising the rate from <code>u0</code> to <code>u1</code> (<code>u0 &lt; u1</code>) yields an exact gain of <code>P(u1 − u0) &gt; 0</code>; (2) <code>pangenotypic_daa_price_access_expansion</code> (pangenotypic daa price access expansion) establishes <code>B / p1 − B / p0 = (B · (p0 − p1)) / (p0 · p1) ∧ B / p0 &lt; B / p1</code>; (3) <code>micro_elimination_cirrhosis_prevention_threshold</code> characterizes the net-benefit threshold <code>0 &lt; s·L − cD ↔ cD &lt; s·L</code>; (4) <code>underserved_hcv_population_aggregate</code> proves that across <code>n</code> weighted strata (<code>N(i) ≥ 0</code>, <code>∑ N(i) &gt; 0</code>), uniform per-stratum gains strictly raise the weighted aggregate (<code>finSum (fun i =&gt; N i · g0 i) &lt; finSum (fun i =&gt; N i · g1 i)</code>). A concrete exact-rational witness <code>hepatitis_c_unique_pop_witness</code> over <code>RatQ</code> verifies <code>B = 10000, p0 = 500, p1 = 100</code> satisfying <code>B / p1 − B / p0 = 80 ∧ B / p0 &lt; B / p1</code>.</p><p>All proofs are machine-checked in <code>HepatitisCUniquePopulationsResolution.lean</code> (1,165 lines) using standalone, zero-import (<code>Init</code>-only) Lean 4 (<code>v4.36.0</code>) with zero <code>sorry</code>/<code>admit</code>/custom axioms (standard axioms <code>[propext, Classical.choice, Quot.sound]</code> only), cross-checked by an independent 5,000-trial exact-rational Python verification suite (<code>verify_all.py</code>) and GitHub Actions CI. Source repository: https://github.com/sntntHb/hlth-20250-hepatitis-c-unique-populations-lean4.</p>",
   "upload_type": "software",
   "license": "MIT",
   "creators": [
     {
-      "name": "sntntHb"
+      "name": "Takeyama, Keito"
     }
   ],
   "keywords": [
@@ -15,5 +15,12 @@
     "micro-elimination",
     "health-equity",
     "hlth-20250"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "10.3390/v13061048",
+      "relation": "references",
+      "scheme": "doi"
+    }
   ]
 }
